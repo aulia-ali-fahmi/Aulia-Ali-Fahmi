@@ -18,6 +18,6 @@ Here are some ideas to get you started:
 
 - 🔭 I’m currently working on an end-to-end TCO Analysis project.
 - 🌱 I’m currently learning more about data visualization and business intelligence.
-- 📫 How to reach me: [LinkedIn](linkedin.com/in/aulia-ali-fahmi)
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/aulia-ali-fahmi)
 
   Thank you for reading!
