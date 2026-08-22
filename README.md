@@ -16,8 +16,13 @@ Here are some ideas to get you started:
 -->
 ### Hi there 👋, I'm Aulia Ali Fahmi
 
-- 🔭 I’m currently working on an end-to-end TCO Analysis project.
-- 🌱 I’m currently learning more about data visualization and business intelligence.
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/aulia-ali-fahmi)
+### 🔭 Current Focus
+- Building **Automated Data Quality & Validation Pipelines** (Python, DuckDB, Custom Assertions, Quarantine Mechanisms).
+
+### 🛠️ Tech Stack & Skills
+- **Data Engineering & QA:** Python, SQL, DuckDB, Data Quarantine, Automated Assertions, Data Reconciliation.
+- **Data Analysis & Viz:** SQL, Tableau, TCO & Financial Data Analysis.
+  
+### 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/aulia-ali-fahmi)
 
   Thank you for reading!
